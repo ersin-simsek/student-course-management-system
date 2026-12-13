@@ -1,17 +1,17 @@
 -- Sample data for demonstration and testing
 
 INSERT INTO students (first_name, last_name, email)
-VALUES ('Anna', 'Kowalska', 'anna.kowalska@example.com');
+VALUES ('Demo', 'Student 01', 'student01@example.invalid');
 INSERT INTO students (first_name, last_name, email)
-VALUES ('Piotr', 'Nowak', 'piotr.nowak@example.com');
+VALUES ('Demo', 'Student 02', 'student02@example.invalid');
 INSERT INTO students (first_name, last_name, email)
-VALUES ('Maria', 'Wisniewska', 'maria.wisniewska@example.com');
+VALUES ('Demo', 'Student 03', 'student03@example.invalid');
 INSERT INTO students (first_name, last_name, email)
-VALUES ('Jakub', 'Wojcik', 'jakub.wojcik@example.com');
+VALUES ('Demo', 'Student 04', 'student04@example.invalid');
 INSERT INTO students (first_name, last_name, email)
-VALUES ('Zofia', 'Kaminska', 'zofia.kaminska@example.com');
+VALUES ('Demo', 'Student 05', 'student05@example.invalid');
 INSERT INTO students (first_name, last_name, email)
-VALUES ('Marek', 'Lewandowski', 'marek.lewandowski@example.com');
+VALUES ('Demo', 'Student 06', 'student06@example.invalid');
 
 INSERT INTO courses (course_name, ects)
 VALUES ('Database Systems', 6);

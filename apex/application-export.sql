@@ -34,7 +34,7 @@ prompt APPLICATION 207335 - Student Course Management System
 --   Application:     207335
 --   Name:            Student Course Management System
 --   Date and Time:   12:30 Monday June 15, 2026
---   Exported By:     ERSINSIMSEKBTU@GMAIL.COM
+--   Exported By:     portfolio-demo@example.invalid
 --   Flashback:       0
 --   Export Type:     Application Export
 --     Pages:                     11
@@ -108,8 +108,8 @@ wwv_imp_workspace.create_flow(
 ,p_substitution_value_01=>'Student Course Management System'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260615120138Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 ,p_file_prefix=>nvl(wwv_flow_application_install.get_static_app_file_prefix,'')
 ,p_files_version=>2461206214018
 ,p_version_scn=>'15778613366223'
@@ -144,8 +144,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:NcagEyRP_F17oe14bnrSYSYienkBgpdRSvH17g_NxoE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846190177234909512)
@@ -157,8 +157,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:FJR60MFzlfEjx0PvnpYBK4631rNeUHXaF3eGFKxcTgE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846190423438909512)
@@ -172,8 +172,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:dQTHqehcDG0h-d-qmHe5lf-DuViElEHDw9zMkscLr6M'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846190700249909513)
@@ -187,8 +187,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:CU9J9l4sUtY-UffjdBCosfDW6ER-I0swXpw8GekLiYQ'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846191052437909513)
@@ -199,8 +199,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:jJTPfH8wphTXe7ahDytF6PbWlPl1mXrDRYylCDda0k0'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846191357906909514)
@@ -212,8 +212,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:oAqKgc-cSRXHDMjfwwNIgo78WqYXKjQz8MWGBG6Euj0'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846191690944909514)
@@ -225,8 +225,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:uT4QhQbZQY61UFxAGl7ieo2urrCo8jUsFNprrg7lGHo'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846191905048909515)
@@ -239,8 +239,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:wAjuCAsVhoIbbuKGWTMQ__Rd_YS_sY9KgWhpqOO11mc'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846192253010909515)
@@ -251,8 +251,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:GIeRbUJQ8yKfen6-dFvkghmSUZXFoUAXCCTNRhCJgh0'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846192530014909515)
@@ -263,8 +263,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:4M27aN0U-JyQ0prILtI8ITLXOphqUdO-xWNcwkSL1SI'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846192852637909516)
@@ -275,8 +275,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:tNGqNT-VaoKqWOwKbAdEqb6C0QO-GMcYRZJLXjScHMo'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846193186342909516)
@@ -287,8 +287,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:vJP7K77hiNj1R2RE6dHVyRAhlmxDg6KGn4yRE20J9Qw'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846193438253909516)
@@ -297,8 +297,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:fiSZ-OfcUl-d0e0dtJUYffG7q61xKsHlomsv7ZU1BMw'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_plugin_setting(
  p_id=>wwv_flow_imp.id(8846193713737909517)
@@ -307,8 +307,8 @@ wwv_flow_imp_shared.create_plugin_setting(
 ,p_version_scn=>'SH256:dRkCWi6vQMhdQUSqb0QlRls9iYcsZ93IPYrbTqFqJFE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -321,8 +321,8 @@ wwv_flow_imp_shared.create_list(
 ,p_version_scn=>'SH256:vnb1-G39r80BPE-5P2Enpuf0sMSVvBeNQDVbFiNwRto'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161227Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8846209002951909548)
@@ -335,8 +335,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_type=>'TARGET_PAGE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161227Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161227Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8846209689464909549)
@@ -349,8 +349,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_type=>'TARGET_PAGE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161227Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161227Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8846210163547909550)
@@ -364,8 +364,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_type=>'TARGET_PAGE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161227Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161227Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -378,8 +378,8 @@ wwv_flow_imp_shared.create_list(
 ,p_version_scn=>'SH256:4hA7hpoVgvtoVDfq8DQiCcNHbd1FXeXtGUnVg-uRksc'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164217Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8847609627163626324)
@@ -392,8 +392,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_for_pages=>'6,7'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8850652684516741848)
@@ -406,8 +406,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_for_pages=>'12'
 ,p_created_on=>wwv_flow_imp.dz('20260614164217Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164217Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8847741356372981379)
@@ -420,8 +420,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_for_pages=>'8,9'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8846206560494909542)
@@ -433,8 +433,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_type=>'TARGET_PAGE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8850286422709073072)
@@ -447,8 +447,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_for_pages=>'10'
 ,p_created_on=>wwv_flow_imp.dz('20260614163942Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163942Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_list_item(
  p_id=>wwv_flow_imp.id(8847255073819951331)
@@ -461,8 +461,8 @@ wwv_flow_imp_shared.create_list_item(
 ,p_list_item_current_for_pages=>'4,5'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -1480,8 +1480,8 @@ wwv_flow_imp_shared.create_app_static_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614213752Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614214018Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -1657,8 +1657,8 @@ wwv_flow_imp_shared.create_app_static_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213904Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -2022,8 +2022,8 @@ wwv_flow_imp_shared.create_app_static_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213905Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -2398,8 +2398,8 @@ wwv_flow_imp_shared.create_app_static_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213905Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -2432,8 +2432,8 @@ wwv_flow_imp_shared.create_app_static_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213904Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -3483,8 +3483,8 @@ wwv_flow_imp_shared.create_app_static_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213906Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -3502,8 +3502,8 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -3538,8 +3538,8 @@ wwv_flow_imp_shared.create_list_of_values(
 ,p_version_scn=>'SH256:CnCBOq-zabcz-aPWKwU8C5KDeZy6YuyjvpJoTrTywfI'
 ,p_created_on=>wwv_flow_imp.dz('20260614161227Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161227Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_static_lov_data(
  p_id=>wwv_flow_imp.id(8846208689969909547)
@@ -3574,8 +3574,8 @@ wwv_flow_imp_shared.create_menu(
 ,p_static_id=>'breadcrumb'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164217Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_menu_option(
  p_id=>wwv_flow_imp.id(8847614623208626614)
@@ -3585,8 +3585,8 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_page_id=>6
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_menu_option(
  p_id=>wwv_flow_imp.id(8850653699808741853)
@@ -3596,8 +3596,8 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_page_id=>12
 ,p_created_on=>wwv_flow_imp.dz('20260614164217Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164217Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_menu_option(
  p_id=>wwv_flow_imp.id(8847746779260981706)
@@ -3607,8 +3607,8 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_page_id=>8
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_menu_option(
  p_id=>wwv_flow_imp.id(8846194883800909519)
@@ -3618,8 +3618,8 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_page_id=>1
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_menu_option(
  p_id=>wwv_flow_imp.id(8850287452154073077)
@@ -3629,8 +3629,8 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_page_id=>10
 ,p_created_on=>wwv_flow_imp.dz('20260614163942Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163942Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_menu_option(
  p_id=>wwv_flow_imp.id(8847260381792951674)
@@ -3640,8 +3640,8 @@ wwv_flow_imp_shared.create_menu_option(
 ,p_page_id=>4
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -3701,8 +3701,8 @@ wwv_flow_imp_shared.create_theme(
 ,p_version_scn_master=>'SH256:WOPVC8vP1TPWUxczh2dJ4mCZcNGSTzA1cn8DjR2oQjY'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213707Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -3721,8 +3721,8 @@ wwv_flow_imp_shared.create_theme_style(
 ,p_theme_roller_read_only=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614213436Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213707Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -4605,8 +4605,8 @@ wwv_flow_imp_shared.create_theme_file(
 ,p_file_content=>wwv_flow_imp.varchar2_to_blob(wwv_flow_imp.g_varchar2_table)
 ,p_created_on=>wwv_flow_imp.dz('20260614213436Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213707Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -4640,8 +4640,8 @@ wwv_flow_imp_shared.create_build_option(
 ,p_version_scn=>'SH256:1lQI3DW9n-0ZEGoDXUirkaB0JWCIATVWpJZCTCkODmI'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -4668,8 +4668,8 @@ wwv_flow_imp_shared.create_authentication(
 ,p_version_scn=>'SH256:MwlwV9vQNyvTGV3nRFfTrp5n7mJ1Ugme2lUrlsOYuxw'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -4690,8 +4690,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'14'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -4709,8 +4709,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'13'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614213221Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8846207456620909544)
@@ -4743,8 +4743,8 @@ wwv_flow_imp_page.create_page_plug(
   'output_as', 'HTML')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614213221Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8856778881398340544)
@@ -4800,8 +4800,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_source_type=>'NATIVE_DYNAMIC_CONTENT'
 ,p_created_on=>wwv_flow_imp.dz('20260614211329Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614212851Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8856774619260340502)
@@ -4819,8 +4819,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_warn_on_unsaved_changes=>null
 ,p_created_on=>wwv_flow_imp.dz('20260614174516Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614210811Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8856774750084340503)
@@ -4838,8 +4838,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_warn_on_unsaved_changes=>null
 ,p_created_on=>wwv_flow_imp.dz('20260614174516Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614210811Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8856774538376340501)
@@ -4858,8 +4858,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_icon_css_classes=>'fa-lg fa-dataset'
 ,p_created_on=>wwv_flow_imp.dz('20260614173318Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614210811Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8856774816961340504)
@@ -4877,8 +4877,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_warn_on_unsaved_changes=>null
 ,p_created_on=>wwv_flow_imp.dz('20260614174516Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614210811Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -4896,8 +4896,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614164711Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847260471160951674)
@@ -4914,8 +4914,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_menu_template_id=>4073839682315169711
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847255878594951661)
@@ -4960,8 +4960,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164711Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet(
  p_id=>wwv_flow_imp.id(8847255921991951661)
@@ -4980,8 +4980,8 @@ wwv_flow_imp_page.create_worksheet(
 ,p_internal_uid=>8847255921991951661
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164711Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847258398208951670)
@@ -4995,8 +4995,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847257578257951668)
@@ -5010,8 +5010,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847257999181951669)
@@ -5025,8 +5025,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847257149121951665)
@@ -5039,8 +5039,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_display_text_as=>'HIDDEN_ESCAPE_SC'
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_rpt(
  p_id=>wwv_flow_imp.id(8850898891603118035)
@@ -5052,8 +5052,8 @@ wwv_flow_imp_page.create_worksheet_rpt(
 ,p_report_columns=>'STUDENT_ID:FIRST_NAME:LAST_NAME:EMAIL'
 ,p_created_on=>wwv_flow_imp.dz('20260614164711Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164711Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847258772292951671)
@@ -5071,8 +5071,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_button_redirect_url=>'f?p=&APP_ID.:5:&APP_SESSION.::&DEBUG.:5::'
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_da_event(
  p_id=>wwv_flow_imp.id(8847259179620951672)
@@ -5086,8 +5086,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_event_type=>'apexafterclosedialog'
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_da_action(
  p_id=>wwv_flow_imp.id(8847259514640951672)
@@ -5103,8 +5103,8 @@ wwv_flow_imp_page.create_page_da_action(
   'maintain_pagination', 'N')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161928Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -5125,8 +5125,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20260614161923Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847250972840951326)
@@ -5139,8 +5139,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847247846009951318)
@@ -5159,8 +5159,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_source_type=>'NATIVE_FORM'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847251320886951327)
@@ -5177,8 +5177,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_warn_on_unsaved_changes=>null
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_component_da_action(
  p_id=>wwv_flow_imp.id(8847251806087951328)
@@ -5188,8 +5188,8 @@ wwv_flow_imp_page.create_component_da_action(
 ,p_static_id=>'native-dialog-cancel'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847253121482951329)
@@ -5209,8 +5209,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'INSERT'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847252314606951328)
@@ -5232,8 +5232,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'DELETE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847252730761951328)
@@ -5253,8 +5253,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'UPDATE'
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847249396007951324)
@@ -5279,8 +5279,8 @@ wwv_flow_imp_page.create_page_item(
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847248543248951323)
@@ -5305,8 +5305,8 @@ wwv_flow_imp_page.create_page_item(
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847248911709951323)
@@ -5331,8 +5331,8 @@ wwv_flow_imp_page.create_page_item(
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847248170976951321)
@@ -5351,8 +5351,8 @@ wwv_flow_imp_page.create_page_item(
   'value_protected', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847254380639951330)
@@ -5367,8 +5367,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847254380639951330
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847253595216951329)
@@ -5385,8 +5385,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847253595216951329
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847253937525951330)
@@ -5405,8 +5405,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847253937525951330
 ,p_created_on=>wwv_flow_imp.dz('20260614161924Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161924Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -5424,8 +5424,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614165450Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847614719931626614)
@@ -5442,8 +5442,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_menu_template_id=>4073839682315169711
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847610228807626603)
@@ -5488,8 +5488,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165450Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet(
  p_id=>wwv_flow_imp.id(8847610337386626603)
@@ -5508,8 +5508,8 @@ wwv_flow_imp_page.create_worksheet(
 ,p_internal_uid=>8847610337386626603
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165450Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847611546212626607)
@@ -5522,8 +5522,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_display_text_as=>'HIDDEN_ESCAPE_SC'
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847611916320626609)
@@ -5537,8 +5537,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847612370050626610)
@@ -5553,8 +5553,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_rpt(
  p_id=>wwv_flow_imp.id(8852575794588817156)
@@ -5566,8 +5566,8 @@ wwv_flow_imp_page.create_worksheet_rpt(
 ,p_report_columns=>'COURSE_ID:COURSE_NAME:ECTS'
 ,p_created_on=>wwv_flow_imp.dz('20260614165450Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165450Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847613085864626612)
@@ -5585,8 +5585,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_button_redirect_url=>'f?p=&APP_ID.:7:&APP_SESSION.::&DEBUG.:7::'
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_da_event(
  p_id=>wwv_flow_imp.id(8847613471464626612)
@@ -5600,8 +5600,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_event_type=>'apexafterclosedialog'
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_da_action(
  p_id=>wwv_flow_imp.id(8847613897222626613)
@@ -5617,8 +5617,8 @@ wwv_flow_imp_page.create_page_da_action(
   'maintain_pagination', 'N')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162305Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162305Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -5639,8 +5639,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20260614162301Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847605599630626319)
@@ -5653,8 +5653,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847603106661626315)
@@ -5673,8 +5673,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_source_type=>'NATIVE_FORM'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847605905934626320)
@@ -5691,8 +5691,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_warn_on_unsaved_changes=>null
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_component_da_action(
  p_id=>wwv_flow_imp.id(8847606457129626321)
@@ -5702,8 +5702,8 @@ wwv_flow_imp_page.create_component_da_action(
 ,p_static_id=>'native-dialog-cancel'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847607788654626322)
@@ -5723,8 +5723,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'INSERT'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847606912056626321)
@@ -5746,8 +5746,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'DELETE'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847607313924626321)
@@ -5767,8 +5767,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'UPDATE'
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847603497311626317)
@@ -5787,8 +5787,8 @@ wwv_flow_imp_page.create_page_item(
   'value_protected', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847603858521626318)
@@ -5813,8 +5813,8 @@ wwv_flow_imp_page.create_page_item(
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847604208256626318)
@@ -5837,8 +5837,8 @@ wwv_flow_imp_page.create_page_item(
   'virtual_keyboard', 'decimal')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847608999168626323)
@@ -5853,8 +5853,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847608999168626323
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847608159529626322)
@@ -5871,8 +5871,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847608159529626322
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847608527415626323)
@@ -5891,8 +5891,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847608527415626323
 ,p_created_on=>wwv_flow_imp.dz('20260614162302Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162302Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -5910,8 +5910,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614165612Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847746847801981706)
@@ -5928,8 +5928,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_menu_template_id=>4073839682315169711
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847741878265981690)
@@ -5974,8 +5974,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165612Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet(
  p_id=>wwv_flow_imp.id(8847741956030981690)
@@ -5994,8 +5994,8 @@ wwv_flow_imp_page.create_worksheet(
 ,p_internal_uid=>8847741956030981690
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165612Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847743982143981698)
@@ -6010,8 +6010,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847743130290981694)
@@ -6024,8 +6024,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_display_text_as=>'HIDDEN_ESCAPE_SC'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847744370621981700)
@@ -6040,8 +6040,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847744775472981701)
@@ -6055,8 +6055,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8847743542575981697)
@@ -6071,8 +6071,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_rpt(
  p_id=>wwv_flow_imp.id(8853345624660825326)
@@ -6084,8 +6084,8 @@ wwv_flow_imp_page.create_worksheet_rpt(
 ,p_report_columns=>'ENROLLMENT_ID:STUDENT_ID:COURSE_ID:GRADE:STATUS'
 ,p_created_on=>wwv_flow_imp.dz('20260614165612Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165612Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847745194034981703)
@@ -6103,8 +6103,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_button_redirect_url=>'f?p=&APP_ID.:9:&APP_SESSION.::&DEBUG.:9::'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_da_event(
  p_id=>wwv_flow_imp.id(8847745594338981703)
@@ -6118,8 +6118,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_event_type=>'apexafterclosedialog'
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_da_action(
  p_id=>wwv_flow_imp.id(8847745995150981704)
@@ -6135,8 +6135,8 @@ wwv_flow_imp_page.create_page_da_action(
   'maintain_pagination', 'N')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162428Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162428Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -6157,8 +6157,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20260614162424Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614202427Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847737239762981374)
@@ -6171,8 +6171,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8847733458884981368)
@@ -6191,8 +6191,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_source_type=>'NATIVE_FORM'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847737617016981375)
@@ -6209,8 +6209,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_warn_on_unsaved_changes=>null
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_component_da_action(
  p_id=>wwv_flow_imp.id(8847738149028981376)
@@ -6220,8 +6220,8 @@ wwv_flow_imp_page.create_component_da_action(
 ,p_static_id=>'native-dialog-cancel'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847739420545981377)
@@ -6241,8 +6241,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'INSERT'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847738698907981376)
@@ -6264,8 +6264,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'DELETE'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8847739079630981377)
@@ -6285,8 +6285,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_database_action=>'UPDATE'
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847734511275981371)
@@ -6313,8 +6313,8 @@ wwv_flow_imp_page.create_page_item(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614201928Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847733718342981370)
@@ -6333,8 +6333,8 @@ wwv_flow_imp_page.create_page_item(
   'value_protected', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847734941454981372)
@@ -6357,8 +6357,8 @@ wwv_flow_imp_page.create_page_item(
   'virtual_keyboard', 'decimal')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847735343626981372)
@@ -6374,8 +6374,8 @@ wwv_flow_imp_page.create_page_item(
   'value_protected', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614202427Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8847734100510981371)
@@ -6402,8 +6402,8 @@ wwv_flow_imp_page.create_page_item(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614201902Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847740608484981378)
@@ -6418,8 +6418,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847740608484981378
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847739812711981377)
@@ -6436,8 +6436,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847739812711981377
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8847740280841981378)
@@ -6456,8 +6456,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8847740280841981378
 ,p_created_on=>wwv_flow_imp.dz('20260614162425Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614162425Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -6475,8 +6475,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20260614163942Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260615120138Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8850286834825073075)
@@ -6493,8 +6493,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_menu_template_id=>4073839682315169711
 ,p_created_on=>wwv_flow_imp.dz('20260614163942Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163942Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8850309982261073364)
@@ -6560,8 +6560,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614163945Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260615120138Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet(
  p_id=>wwv_flow_imp.id(8850310040640073364)
@@ -6578,8 +6578,8 @@ wwv_flow_imp_page.create_worksheet(
 ,p_internal_uid=>8850310040640073364
 ,p_created_on=>wwv_flow_imp.dz('20260614163945Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165617Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8850311660187073371)
@@ -6593,8 +6593,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614163945Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163945Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8850312066891073372)
@@ -6609,8 +6609,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614163945Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163945Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8850312414088073373)
@@ -6624,8 +6624,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614163945Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163945Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_column(
  p_id=>wwv_flow_imp.id(8850311265850073368)
@@ -6639,8 +6639,8 @@ wwv_flow_imp_page.create_worksheet_column(
 ,p_available_clientside=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614163945Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614163945Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_worksheet_rpt(
  p_id=>wwv_flow_imp.id(8853083348032172589)
@@ -6652,8 +6652,8 @@ wwv_flow_imp_page.create_worksheet_rpt(
 ,p_report_columns=>'STUDENT_NAME:COURSE_NAME:GRADE:STATUS'
 ,p_created_on=>wwv_flow_imp.dz('20260614165617Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614165617Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8856778945328340545)
@@ -6675,8 +6675,8 @@ wwv_flow_imp_page.create_page_item(
   'page_action_on_selection', 'SUBMIT')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260615115447Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260615115918Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -6694,8 +6694,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'23'
 ,p_created_on=>wwv_flow_imp.dz('20260614164217Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614194122Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8850653025228741851)
@@ -6712,8 +6712,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_menu_template_id=>4073839682315169711
 ,p_created_on=>wwv_flow_imp.dz('20260614164217Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614164217Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8856775673701340512)
@@ -6729,8 +6729,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_source_type=>'NATIVE_JET_CHART'
 ,p_created_on=>wwv_flow_imp.dz('20260614183329Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614192213Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart(
  p_id=>wwv_flow_imp.id(8856775761147340513)
@@ -6757,8 +6757,8 @@ wwv_flow_imp_page.create_jet_chart(
 ,p_legend_position=>'auto'
 ,p_created_on=>wwv_flow_imp.dz('20260614183329Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183329Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart_series(
  p_id=>wwv_flow_imp.id(8856775882403340514)
@@ -6782,8 +6782,8 @@ wwv_flow_imp_page.create_jet_chart_series(
 ,p_items_label_position=>'auto'
 ,p_created_on=>wwv_flow_imp.dz('20260614183329Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183329Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart_axis(
  p_id=>wwv_flow_imp.id(8856775982023340515)
@@ -6801,8 +6801,8 @@ wwv_flow_imp_page.create_jet_chart_axis(
 ,p_tick_label_position=>'outside'
 ,p_created_on=>wwv_flow_imp.dz('20260614183329Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183329Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart_axis(
  p_id=>wwv_flow_imp.id(8856776086778340516)
@@ -6821,8 +6821,8 @@ wwv_flow_imp_page.create_jet_chart_axis(
 ,p_tick_label_rendered=>'on'
 ,p_created_on=>wwv_flow_imp.dz('20260614183329Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183329Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8856775176582340507)
@@ -6839,8 +6839,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_source_type=>'NATIVE_JET_CHART'
 ,p_created_on=>wwv_flow_imp.dz('20260614183038Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614192213Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart(
  p_id=>wwv_flow_imp.id(8856775254049340508)
@@ -6867,8 +6867,8 @@ wwv_flow_imp_page.create_jet_chart(
 ,p_legend_position=>'auto'
 ,p_created_on=>wwv_flow_imp.dz('20260614183038Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183038Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart_series(
  p_id=>wwv_flow_imp.id(8856775395841340509)
@@ -6889,8 +6889,8 @@ wwv_flow_imp_page.create_jet_chart_series(
 ,p_items_label_position=>'auto'
 ,p_created_on=>wwv_flow_imp.dz('20260614183038Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183038Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart_axis(
  p_id=>wwv_flow_imp.id(8856775406765340510)
@@ -6908,8 +6908,8 @@ wwv_flow_imp_page.create_jet_chart_axis(
 ,p_tick_label_position=>'outside'
 ,p_created_on=>wwv_flow_imp.dz('20260614183038Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183038Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_jet_chart_axis(
  p_id=>wwv_flow_imp.id(8856775518742340511)
@@ -6928,8 +6928,8 @@ wwv_flow_imp_page.create_jet_chart_axis(
 ,p_tick_label_rendered=>'on'
 ,p_created_on=>wwv_flow_imp.dz('20260614183038Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614183038Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_report_region(
  p_id=>wwv_flow_imp.id(8856776987918340525)
@@ -6993,8 +6993,8 @@ wwv_flow_imp_page.create_report_region(
 ,p_plug_query_strip_html=>'N'
 ,p_created_on=>wwv_flow_imp.dz('20260614194122Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614194122Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_report_columns(
  p_id=>wwv_flow_imp.id(8856778439480340540)
@@ -7006,7 +7006,7 @@ wwv_flow_imp_page.create_report_columns(
 ,p_derived_column=>'N'
 ,p_include_in_export=>'Y'
 ,p_updated_on=>wwv_flow_imp.dz('20260614194122Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_report_columns(
  p_id=>wwv_flow_imp.id(8856778504963340541)
@@ -7019,7 +7019,7 @@ wwv_flow_imp_page.create_report_columns(
 ,p_derived_column=>'N'
 ,p_include_in_export=>'Y'
 ,p_updated_on=>wwv_flow_imp.dz('20260614194122Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_report_columns(
  p_id=>wwv_flow_imp.id(8856778663568340542)
@@ -7031,7 +7031,7 @@ wwv_flow_imp_page.create_report_columns(
 ,p_derived_column=>'N'
 ,p_include_in_export=>'Y'
 ,p_updated_on=>wwv_flow_imp.dz('20260614194122Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_report_columns(
  p_id=>wwv_flow_imp.id(8856778324418340539)
@@ -7043,7 +7043,7 @@ wwv_flow_imp_page.create_report_columns(
 ,p_derived_column=>'N'
 ,p_include_in_export=>'Y'
 ,p_updated_on=>wwv_flow_imp.dz('20260614194122Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8856776363558340519)
@@ -7067,8 +7067,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_show_total_row_count=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614191719Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614193327Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_card(
  p_id=>wwv_flow_imp.id(8856776490389340520)
@@ -7086,7 +7086,7 @@ wwv_flow_imp_page.create_card(
 ,p_media_display_position=>'BODY'
 ,p_media_sizing=>'FIT'
 ,p_updated_on=>wwv_flow_imp.dz('20260614193327Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8856776785279340523)
@@ -7110,8 +7110,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_show_total_row_count=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614192213Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614193327Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_card(
  p_id=>wwv_flow_imp.id(8856776804319340524)
@@ -7129,7 +7129,7 @@ wwv_flow_imp_page.create_card(
 ,p_media_display_position=>'BODY'
 ,p_media_sizing=>'FIT'
 ,p_updated_on=>wwv_flow_imp.dz('20260614193327Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8856776123398340517)
@@ -7153,8 +7153,8 @@ wwv_flow_imp_page.create_page_plug(
 ,p_show_total_row_count=>false
 ,p_created_on=>wwv_flow_imp.dz('20260614185225Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614193259Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_card(
  p_id=>wwv_flow_imp.id(8856776226431340518)
@@ -7172,7 +7172,7 @@ wwv_flow_imp_page.create_card(
 ,p_media_display_position=>'BODY'
 ,p_media_sizing=>'FIT'
 ,p_updated_on=>wwv_flow_imp.dz('20260614193259Z')
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
@@ -7193,8 +7193,8 @@ wwv_flow_imp_page.create_page(
 ,p_page_component_map=>'12'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_last_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_last_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_last_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_plug(
  p_id=>wwv_flow_imp.id(8846200452030909536)
@@ -7210,8 +7210,8 @@ wwv_flow_imp_page.create_page_plug(
   'output_as', 'HTML')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_button(
  p_id=>wwv_flow_imp.id(8846202034429909538)
@@ -7229,8 +7229,8 @@ wwv_flow_imp_page.create_page_button(
 ,p_grid_new_row=>'Y'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8846201322925909538)
@@ -7253,8 +7253,8 @@ wwv_flow_imp_page.create_page_item(
   'submit_when_enter_pressed', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8846201741386909538)
@@ -7274,8 +7274,8 @@ wwv_flow_imp_page.create_page_item(
   'use_defaults', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_item(
  p_id=>wwv_flow_imp.id(8846200920585909537)
@@ -7301,8 +7301,8 @@ wwv_flow_imp_page.create_page_item(
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8846206192570909542)
@@ -7317,8 +7317,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8846206192570909542
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8846205748042909541)
@@ -7334,8 +7334,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8846205748042909541
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8846202486063909539)
@@ -7352,8 +7352,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8846202486063909539
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_invokeapi_comp_param(
  p_id=>wwv_flow_imp.id(8846203474609909540)
@@ -7368,8 +7368,8 @@ wwv_flow_imp_shared.create_invokeapi_comp_param(
 ,p_value=>'P9999_PASSWORD'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_invokeapi_comp_param(
  p_id=>wwv_flow_imp.id(8846203981918909540)
@@ -7383,8 +7383,8 @@ wwv_flow_imp_shared.create_invokeapi_comp_param(
 ,p_value_type=>'API_DEFAULT'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_invokeapi_comp_param(
  p_id=>wwv_flow_imp.id(8846202907911909539)
@@ -7399,8 +7399,8 @@ wwv_flow_imp_shared.create_invokeapi_comp_param(
 ,p_value=>'P9999_USERNAME'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(8846204394277909540)
@@ -7417,8 +7417,8 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>8846204394277909540
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_invokeapi_comp_param(
  p_id=>wwv_flow_imp.id(8846205387177909541)
@@ -7433,8 +7433,8 @@ wwv_flow_imp_shared.create_invokeapi_comp_param(
 ,p_value=>'P9999_REMEMBER'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 wwv_flow_imp_shared.create_invokeapi_comp_param(
  p_id=>wwv_flow_imp.id(8846204878363909541)
@@ -7450,8 +7450,8 @@ wwv_flow_imp_shared.create_invokeapi_comp_param(
 ,p_value=>'lower( :P9999_USERNAME )'
 ,p_created_on=>wwv_flow_imp.dz('20260614161226Z')
 ,p_updated_on=>wwv_flow_imp.dz('20260614161226Z')
-,p_created_by=>'ERSINSIMSEKBTU@GMAIL.COM'
-,p_updated_by=>'ERSINSIMSEKBTU@GMAIL.COM'
+,p_created_by=>'portfolio-demo@example.invalid'
+,p_updated_by=>'portfolio-demo@example.invalid'
 );
 end;
 /
