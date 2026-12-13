@@ -17,17 +17,7 @@ Oracle Database, SQL and PL/SQL provide the data layer. Oracle APEX 26.1.0 and t
 
 ## Screenshots
 
-![Management dashboard](screenshots/dashboard.png)
-
-![Student results](screenshots/student-results.png)
-
-[Student performance view](screenshots/student-performance.png)
-
-[Course statistics](screenshots/course-statistics.png)
-
-[Enrollment audit trail](screenshots/enrollment-audit.png)
-
-[Database upgrade verification](screenshots/upgrade-results.png)
+![Course statistics from the analytical view](screenshots/course-statistics.png)
 
 ## Database model
 
@@ -64,7 +54,7 @@ Student emails and student/course pairs are unique. ECTS values are 1–30. Grad
 1. In the Oracle APEX workspace, open **SQL Workshop → SQL Scripts**. Run the schema, then the sample data.
    - [`database/schema.sql`](database/schema.sql)
    - [`database/sample-data.sql`](database/sample-data.sql)
-2. In **App Builder → Import**, upload the SQL export, follow the wizard, install the application and run it. The export came from application 207335 on APEX 26.1.0. Your workspace may assign a different ID. [`apex/application-export.sql`](apex/application-export.sql)
+2. In **App Builder → Import**, upload the SQL export, follow the wizard, install the application and run it. The export came from application 207335 on APEX 26.1.0. Your workspace may assign a different ID. `apex/application-export.sql`
 
 ## Optional database upgrade
 

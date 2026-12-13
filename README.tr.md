@@ -17,17 +17,7 @@ Veri katmanı Oracle Database, SQL ve PL/SQL kullanır. Arayüz Oracle APEX 26.1
 
 ## Ekran görüntüleri
 
-![Yönetim paneli](screenshots/dashboard.png)
-
-![Öğrenci sonuçları](screenshots/student-results.png)
-
-[Öğrenci performansı görünümü](screenshots/student-performance.png)
-
-[Ders istatistikleri](screenshots/course-statistics.png)
-
-[Ders kaydı değişiklik günlüğü](screenshots/enrollment-audit.png)
-
-[Veri tabanı yükseltme kontrolü](screenshots/upgrade-results.png)
+![Analitik görünümde ders istatistikleri](screenshots/course-statistics.png)
 
 ## Veri tabanı modeli
 
@@ -64,7 +54,7 @@ erDiagram
 1. Oracle APEX çalışma alanında **SQL Workshop → SQL Scripts** bölümünü açın. Önce şemayı, ardından örnek veriyi çalıştırın.
    - [`database/schema.sql`](database/schema.sql)
    - [`database/sample-data.sql`](database/sample-data.sql)
-2. **App Builder → Import** bölümünde SQL dışa aktarım dosyasını yükleyin, sihirbazı izleyerek uygulamayı kurun ve çalıştırın. Dosya, APEX 26.1.0 üzerinde 207335 numaralı uygulamadan alındı. Yeni çalışma alanında uygulama kimliği farklı olabilir. [`apex/application-export.sql`](apex/application-export.sql)
+2. **App Builder → Import** bölümünde SQL dışa aktarım dosyasını yükleyin, sihirbazı izleyerek uygulamayı kurun ve çalıştırın. Dosya, APEX 26.1.0 üzerinde 207335 numaralı uygulamadan alındı. Yeni çalışma alanında uygulama kimliği farklı olabilir. `apex/application-export.sql`
 
 ## İsteğe bağlı veri tabanı yükseltmesi
 
