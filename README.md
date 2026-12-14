@@ -2,22 +2,19 @@
 
 # Student Course Management System
 
-## Project Background
+I developed this project for a database course during my Erasmus+ studies at Rzeszów University of Technology in Poland.
 
-I developed this project for the Database Systems course during my Erasmus+ studies at Rzeszów University of Technology in Poland.
-
-The application provides a central system for managing student information, course enrolments and academic results. It combines relational database design, data management and reporting in an Oracle APEX application.
-
-Oracle Database, SQL and PL/SQL provide the data layer. Oracle APEX 26.1.0 and the Universal Theme provide the application interface.
-
-## Features
-
-- Create, view, edit and delete students and courses. Manage enrolments and grades with Oracle APEX account authentication.
-- Explore joined results in interactive reports with search, sorting and export. The dashboard shows counts, enrolment and pass/fail charts, and top grades.
-
-## Screenshots
+The aim was to manage student information, course enrolments and grades in a single system. Using Oracle APEX, I created an application for managing students, courses and grades and viewing reports. This project gave me practical experience with relational database design and SQL.
 
 ![Course statistics from the analytical view](screenshots/course-statistics.png)
+
+## What it does
+
+- Create, view, edit and delete students and courses (sign-in uses an Oracle APEX account), and manage enrolments and grades.
+- Look at the results in interactive reports that can be searched, sorted and exported.
+- A dashboard summarises totals, enrolments, pass/fail results and the highest grades.
+
+**Oracle APEX 26.1.0 · Oracle Database · SQL · PL/SQL**
 
 ## Database model
 
@@ -45,24 +42,24 @@ erDiagram
     }
 ```
 
-Student emails and student/course pairs are unique. ECTS values are 1–30. Grades are 0–100 and a grade of 50 or higher passes. Deleting a student or course cascades to the related enrolments.
-
-[Example queries](database/useful-queries.sql)
+Student emails and student/course pairs are unique. ECTS values are 1–30, grades are 0–100, and a grade of 50 or higher passes. Deleting a student or a course also deletes the related enrolments. Example queries: [`database/useful-queries.sql`](database/useful-queries.sql)
 
 ## Installation
 
-1. In the Oracle APEX workspace, open **SQL Workshop → SQL Scripts**. Run the schema, then the sample data.
+1. In the Oracle APEX workspace, open **SQL Workshop → SQL Scripts** and run the schema, then the sample data.
    - [`database/schema.sql`](database/schema.sql)
    - [`database/sample-data.sql`](database/sample-data.sql)
-2. In **App Builder → Import**, upload the SQL export, follow the wizard, install the application and run it. The export came from application 207335 on APEX 26.1.0. Your workspace may assign a different ID. `apex/application-export.sql`
+2. In **App Builder → Import**, upload the application export, follow the wizard, install the application and run it. [`apex/application-export.sql`](apex/application-export.sql) The export came from application 207335 on APEX 26.1.0; your workspace may assign a different ID.
 
 ## Optional database upgrade
 
-Run the upgrade script from **SQL Workshop → SQL Scripts** for an existing installation. It adds the audit log, analytical views and a PL/SQL package while retaining existing student, course and enrolment records. Use the verification queries in the script to check the new objects. [`database/upgrade.sql`](database/upgrade.sql)
+For an existing installation, run [`database/upgrade.sql`](database/upgrade.sql) from **SQL Workshop → SQL Scripts**. It keeps the existing students, courses and enrolments and adds an audit log, analytical views and a PL/SQL package. The verification queries at the end of the script check the new objects.
 
 | Database object | Purpose |
 | --- | --- |
 | `TRG_ENROLLMENT_STATUS` / `TRG_SET_ENROLLMENT_STATUS` | Derives the result from the grade. |
-| `ENROLLMENT_AUDIT` / `TRG_ENROLLMENT_AUDIT` | Records enrollment changes. |
+| `ENROLLMENT_AUDIT` / `TRG_ENROLLMENT_AUDIT` | Records enrolment changes. |
 | `STUDENT_PERFORMANCE` / `COURSE_STATISTICS` | Provides student and course analytics. |
 | `STUDENT_COURSE_PKG` | Provides averages, pass rates and a validated grade update. |
+
+The sample data uses `example.invalid` addresses, and the screenshot shows only aggregated course statistics.

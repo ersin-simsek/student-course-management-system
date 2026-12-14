@@ -2,22 +2,19 @@
 
 # Student Course Management System
 
-## Projekthintergrund
+Dieses Projekt habe ich während meines Erasmus+-Studiums an der Rzeszów University of Technology in Polen für einen Datenbankkurs entwickelt.
 
-Dieses Projekt habe ich im Rahmen des Datenbankkurses während meines Erasmus+-Studiums an der Rzeszów University of Technology in Polen entwickelt.
-
-Die Anwendung ermöglicht die zentrale Verwaltung von Studierenden, Kursanmeldungen und akademischen Leistungen. Sie verbindet relationales Datenbankdesign, Datenverwaltung und Berichterstellung in einer Oracle-APEX-Anwendung.
-
-Oracle Database, SQL und PL/SQL bilden die Datenschicht. Die Oberfläche verwendet Oracle APEX 26.1.0 und das Universal Theme.
-
-## Funktionen
-
-- Studierende und Kurse anlegen, anzeigen, bearbeiten und löschen. Kursanmeldungen und Noten verwalten. Die Anmeldung erfolgt über ein Oracle-APEX-Konto.
-- Verknüpfte Ergebnisse in interaktiven Berichten durchsuchen, sortieren und exportieren. Das Dashboard zeigt Kennzahlen, Kursanmeldungen, Bestehensquoten und die besten Ergebnisse.
-
-## Screenshots
+Das Ziel war es, Studentendaten, Kursanmeldungen und Noten in einem System zu verwalten. Mit Oracle APEX habe ich eine Anwendung zur Verwaltung von Studierenden, Kursen und Noten sowie zur Anzeige von Berichten erstellt. Dadurch konnte ich praktische Erfahrungen mit relationalen Datenbanken und SQL sammeln.
 
 ![Kursstatistiken aus der analytischen Ansicht](screenshots/course-statistics.png)
+
+## Was die Anwendung tut
+
+- Studierende und Kurse anlegen, anzeigen, bearbeiten und löschen (die Anmeldung erfolgt über ein Oracle-APEX-Konto) und Kursanmeldungen sowie Noten verwalten.
+- Ergebnisse in interaktiven Berichten ansehen, die sich durchsuchen, sortieren und exportieren lassen.
+- Ein Dashboard fasst Gesamtzahlen, Anmeldungen, Bestehens- und Misserfolgszahlen und die höchsten Noten zusammen.
+
+**Oracle APEX 26.1.0 · Oracle Database · SQL · PL/SQL**
 
 ## Datenbankmodell
 
@@ -45,20 +42,18 @@ erDiagram
     }
 ```
 
-E-Mail-Adressen von Studierenden und Kombinationen aus Studierenden und Kursen sind eindeutig. Gültig sind 1–30 ECTS-Punkte und Noten von 0–100. Ab 50 Punkten gilt ein Kurs als bestanden. Beim Löschen eines Kurses oder eines Studierenden werden die zugehörigen Anmeldungen mitgelöscht.
-
-[Beispielabfragen](database/useful-queries.sql)
+E-Mail-Adressen von Studierenden und Kombinationen aus Studierenden und Kursen sind eindeutig. Gültig sind 1–30 ECTS-Punkte und Noten von 0–100; ab 50 Punkten gilt ein Kurs als bestanden. Beim Löschen eines Studierenden oder Kurses werden die zugehörigen Anmeldungen mitgelöscht. Beispielabfragen: [`database/useful-queries.sql`](database/useful-queries.sql)
 
 ## Installation
 
-1. Im Oracle-APEX-Arbeitsbereich **SQL Workshop → SQL Scripts** öffnen. Zuerst das Schema und dann die Beispieldaten ausführen.
+1. Im Oracle-APEX-Arbeitsbereich **SQL Workshop → SQL Scripts** öffnen und zuerst das Schema, dann die Beispieldaten ausführen.
    - [`database/schema.sql`](database/schema.sql)
    - [`database/sample-data.sql`](database/sample-data.sql)
-2. Unter **App Builder → Import** den SQL-Export hochladen, dem Assistenten folgen, die Anwendung installieren und starten. Der Export stammt aus Anwendung 207335 in APEX 26.1.0. Der neue Arbeitsbereich kann eine andere Anwendungs-ID vergeben. `apex/application-export.sql`
+2. Unter **App Builder → Import** den Anwendungsexport hochladen, dem Assistenten folgen, die Anwendung installieren und starten. [`apex/application-export.sql`](apex/application-export.sql) Der Export stammt aus Anwendung 207335 in APEX 26.1.0; der neue Arbeitsbereich kann eine andere ID vergeben.
 
 ## Optionale Datenbankerweiterung
 
-Für eine bestehende Installation das Erweiterungsskript unter **SQL Workshop → SQL Scripts** ausführen. Es ergänzt ein Änderungsprotokoll, analytische Ansichten und ein PL/SQL-Paket. Die vorhandenen Datensätze bleiben erhalten. Die Prüf-Abfragen des Skripts zeigen die neuen Datenbankobjekte. [`database/upgrade.sql`](database/upgrade.sql)
+Für eine bestehende Installation das Skript [`database/upgrade.sql`](database/upgrade.sql) unter **SQL Workshop → SQL Scripts** ausführen. Es behält die vorhandenen Studierenden, Kurse und Anmeldungen bei und ergänzt ein Änderungsprotokoll, analytische Ansichten und ein PL/SQL-Paket. Die Prüf-Abfragen am Ende des Skripts kontrollieren die neuen Objekte.
 
 | Datenbankobjekt | Funktion |
 | --- | --- |
@@ -66,3 +61,5 @@ Für eine bestehende Installation das Erweiterungsskript unter **SQL Workshop �
 | `ENROLLMENT_AUDIT` / `TRG_ENROLLMENT_AUDIT` | Protokolliert Änderungen an Kursanmeldungen. |
 | `STUDENT_PERFORMANCE` / `COURSE_STATISTICS` | Liefert Auswertungen zu Studierenden und Kursen. |
 | `STUDENT_COURSE_PKG` | Bietet Durchschnittswerte, Bestehensquoten und eine validierte Notenänderung. |
+
+Die Beispieldaten verwenden Adressen mit `example.invalid`, und der Screenshot zeigt nur zusammengefasste Kursstatistiken.
