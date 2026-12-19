@@ -57,9 +57,24 @@ Mevcut bir kurulumda [`database/upgrade.sql`](database/upgrade.sql) betiğini **
 
 | Veri tabanı nesnesi | İşlev |
 | --- | --- |
-| `TRG_ENROLLMENT_STATUS` / `TRG_SET_ENROLLMENT_STATUS` | Not üzerinden sonucu hesaplar. |
+| `TRG_ENROLLMENT_STATUS` | Not üzerinden sonucu hesaplar. |
 | `ENROLLMENT_AUDIT` / `TRG_ENROLLMENT_AUDIT` | Ders kaydı değişikliklerini kaydeder. |
 | `STUDENT_PERFORMANCE` / `COURSE_STATISTICS` | Öğrenci ve ders istatistiklerini sunar. |
 | `STUDENT_COURSE_PKG` | Ortalamaları, geçme oranlarını ve kurallı not güncellemeyi sağlar. |
 
 Örnek veride `example.invalid` adresleri kullanılır ve ekran görüntüsünde yalnızca toplanmış ders istatistikleri yer alır.
+
+```mermaid
+erDiagram
+    STUDENTS ||--o{ ENROLLMENTS : has
+    COURSES ||--o{ ENROLLMENTS : includes
+    ENROLLMENTS {
+        NUMBER enrollment_id PK
+        NUMBER student_id FK
+        NUMBER course_id FK
+        NUMBER grade
+        VARCHAR2 status
+    }
+```
+
+[Örnek verileri yükledikten sonra not sınırlarını test et](database/test-grades.sql) · 49.99 → FAILED, 50 → PASSED, NULL → NULL

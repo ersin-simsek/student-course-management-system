@@ -57,9 +57,24 @@ Für eine bestehende Installation das Skript [`database/upgrade.sql`](database/u
 
 | Datenbankobjekt | Funktion |
 | --- | --- |
-| `TRG_ENROLLMENT_STATUS` / `TRG_SET_ENROLLMENT_STATUS` | Leitet das Ergebnis aus der Note ab. |
+| `TRG_ENROLLMENT_STATUS` | Leitet das Ergebnis aus der Note ab. |
 | `ENROLLMENT_AUDIT` / `TRG_ENROLLMENT_AUDIT` | Protokolliert Änderungen an Kursanmeldungen. |
 | `STUDENT_PERFORMANCE` / `COURSE_STATISTICS` | Liefert Auswertungen zu Studierenden und Kursen. |
 | `STUDENT_COURSE_PKG` | Bietet Durchschnittswerte, Bestehensquoten und eine validierte Notenänderung. |
 
 Die Beispieldaten verwenden Adressen mit `example.invalid`, und der Screenshot zeigt nur zusammengefasste Kursstatistiken.
+
+```mermaid
+erDiagram
+    STUDENTS ||--o{ ENROLLMENTS : has
+    COURSES ||--o{ ENROLLMENTS : includes
+    ENROLLMENTS {
+        NUMBER enrollment_id PK
+        NUMBER student_id FK
+        NUMBER course_id FK
+        NUMBER grade
+        VARCHAR2 status
+    }
+```
+
+[Notengrenzen nach dem Laden der Beispieldaten prüfen](database/test-grades.sql) · 49.99 → FAILED, 50 → PASSED, NULL → NULL
