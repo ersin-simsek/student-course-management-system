@@ -36,7 +36,7 @@ END;
 /
 
 -- 2. Automatically derive PASSED / FAILED from the grade.
-CREATE OR REPLACE TRIGGER trg_set_enrollment_status
+CREATE OR REPLACE TRIGGER trg_enrollment_status
 BEFORE INSERT OR UPDATE OF grade ON enrollments
 FOR EACH ROW
 BEGIN
@@ -47,6 +47,15 @@ BEGIN
     ELSE
         :NEW.status := 'FAILED';
     END IF;
+END;
+/
+
+-- Retire the duplicate created by earlier upgrades.
+BEGIN
+    EXECUTE IMMEDIATE 'DROP TRIGGER trg_set_enrollment_status';
+EXCEPTION
+    WHEN OTHERS THEN
+        IF SQLCODE != -4080 THEN RAISE; END IF;
 END;
 /
 

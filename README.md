@@ -57,9 +57,24 @@ For an existing installation, run [`database/upgrade.sql`](database/upgrade.sql)
 
 | Database object | Purpose |
 | --- | --- |
-| `TRG_ENROLLMENT_STATUS` / `TRG_SET_ENROLLMENT_STATUS` | Derives the result from the grade. |
+| `TRG_ENROLLMENT_STATUS` | Derives the result from the grade. |
 | `ENROLLMENT_AUDIT` / `TRG_ENROLLMENT_AUDIT` | Records enrolment changes. |
 | `STUDENT_PERFORMANCE` / `COURSE_STATISTICS` | Provides student and course analytics. |
 | `STUDENT_COURSE_PKG` | Provides averages, pass rates and a validated grade update. |
 
 The sample data uses `example.invalid` addresses, and the screenshot shows only aggregated course statistics.
+
+```mermaid
+erDiagram
+    STUDENTS ||--o{ ENROLLMENTS : has
+    COURSES ||--o{ ENROLLMENTS : includes
+    ENROLLMENTS {
+        NUMBER enrollment_id PK
+        NUMBER student_id FK
+        NUMBER course_id FK
+        NUMBER grade
+        VARCHAR2 status
+    }
+```
+
+[Check grade boundaries after loading sample data](database/test-grades.sql) · 49.99 → FAILED, 50 → PASSED, NULL → NULL
